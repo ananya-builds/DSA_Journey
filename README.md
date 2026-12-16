@@ -15,5 +15,14 @@ Welcome to my Data Structures and Algorithms (DSA) repository! This space serves
 ## Array
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/ananya-builds/DSA_Journey/tree/master/0189-rotate-array) |
 | [0485-max-consecutive-ones](https://github.com/ananya-builds/DSA_Journey/tree/master/0485-max-consecutive-ones) |
+## Math
+|  |
+| ------- |
+| [0189-rotate-array](https://github.com/ananya-builds/DSA_Journey/tree/master/0189-rotate-array) |
+## Two Pointers
+|  |
+| ------- |
+| [0189-rotate-array](https://github.com/ananya-builds/DSA_Journey/tree/master/0189-rotate-array) |
 <!---LeetCode Topics End-->
