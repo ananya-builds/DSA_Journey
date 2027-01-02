@@ -15,6 +15,7 @@ Welcome to my Data Structures and Algorithms (DSA) repository! This space serves
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/ananya-builds/DSA_Journey/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ananya-builds/DSA_Journey/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/ananya-builds/DSA_Journey/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/ananya-builds/DSA_Journey/tree/master/0268-missing-number) |
@@ -28,6 +29,7 @@ Welcome to my Data Structures and Algorithms (DSA) repository! This space serves
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/ananya-builds/DSA_Journey/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ananya-builds/DSA_Journey/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/ananya-builds/DSA_Journey/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/ananya-builds/DSA_Journey/tree/master/0283-move-zeroes) |
@@ -46,5 +48,6 @@ Welcome to my Data Structures and Algorithms (DSA) repository! This space serves
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/ananya-builds/DSA_Journey/tree/master/0015-3sum) |
 | [0268-missing-number](https://github.com/ananya-builds/DSA_Journey/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
